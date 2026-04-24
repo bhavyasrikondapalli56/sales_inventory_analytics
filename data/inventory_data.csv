@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_cost,unit_price,stock_on_hand,reorder_point,max_stock,warehouse
+P001,Industrial Pump,Machinery,800,1200,352,79,523,WH-C
+P002,Hydraulic Valve,Parts,180,350,276,69,559,WH-B
+P003,Steel Coupling,Parts,40,95,387,58,593,WH-B
+P004,Electric Motor,Machinery,1600,2500,67,40,582,WH-C
+P005,Bearing Set,Parts,30,75,126,37,485,WH-C
+P006,Pressure Gauge,Instruments,60,120,475,38,489,WH-B
+P007,Air Compressor,Machinery,2100,3200,355,60,469,WH-A
+P008,Safety Valve,Parts,100,210,488,55,458,WH-C
+P009,Digital Sensor,Instruments,250,450,47,37,413,WH-A
+P010,Gear Assembly,Machinery,550,890,75,55,519,WH-C
